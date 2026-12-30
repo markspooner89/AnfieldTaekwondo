@@ -4,16 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Anfield Taekwondo Club</title>
+<meta name="format-detection" content="telephone=no, email=no">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --paper:#2D3436;
-    --ink:#FFFFFF;
-    --red:#E84118;
-    --line: rgba(255,255,255,0.14);
-    --light-line: rgba(45,52,54,0.14);
+    --paper:#262626;
+    --ink:#F6F6F6;
+    --red:#BD3F42;
+    --red-light:#E57379;
+    --line: rgba(246,246,246,0.14);
+    --light-line: rgba(38,38,38,0.14);
   }
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth;}
@@ -50,7 +52,7 @@
     padding:18px 0;
     position:sticky;
     top:0;
-    background:rgba(45,52,54,0.88);
+    background:rgba(38,38,38,0.88);
     backdrop-filter:blur(10px);
     -webkit-backdrop-filter:blur(10px);
     z-index:10;
@@ -73,18 +75,7 @@
   nav a:hover{border-bottom-color:var(--red);opacity:1;}
 
   /* Hero */
-  .hero{padding:110px 0 90px;position:relative;overflow:hidden;}
-  .hero-stripes{
-    position:absolute;
-    top:0;right:-60px;
-    width:260px;height:100%;
-    display:flex;gap:14px;
-    opacity:0.9;
-    pointer-events:none;
-  }
-  .hero-stripes span{width:14px;height:100%;background:var(--red);transform:skewX(-12deg);opacity:0.15;}
-  .hero-stripes span:nth-child(2){opacity:0.3;}
-  .hero-stripes span:nth-child(3){opacity:0.5;}
+  .hero{padding:110px 0 90px;position:relative;overflow:hidden;background:linear-gradient(115deg, #262626 40%, #3d2728 65%, #6e2e31 100%);}
   .hero .wrap{position:relative;z-index:1;}
   .hero .kicker{
     color:var(--red);
@@ -104,7 +95,7 @@
     max-width:50ch;
     font-size:18px;
     margin-top:26px;
-    color:rgba(255,255,255,0.72);
+    color:rgba(246,246,246,0.72);
   }
   .btn{
     display:inline-flex;
@@ -112,7 +103,7 @@
     gap:10px;
     margin-top:34px;
     background:var(--red);
-    color:#fff;
+    color:#F6F6F6;
     padding:15px 26px;
     text-decoration:none;
     font-weight:700;
@@ -121,7 +112,7 @@
     text-transform:uppercase;
     transition:background 0.2s ease, transform 0.2s ease;
   }
-  .btn:hover{background:#c73a13;transform:translateX(2px);}
+  .btn:hover{background:#A23538;transform:translateX(2px);}
   .btn svg{width:16px;height:16px;flex:none;}
 
   /* Section shared */
@@ -132,14 +123,14 @@
   }
   section .section-head{margin-bottom:40px;}
   section.light{
-    background:#FFFFFF;
-    color:#2D3436;
+    background:#F6F6F6;
+    color:#262626;
     border-top-color: var(--light-line);
   }
 
   /* Features (About) */
   .about-top p{
-    color:rgba(45,52,54,0.75);
+    color:rgba(38,38,38,0.75);
     max-width:62ch;
     font-size:17px;
     margin:0 0 44px;
@@ -165,7 +156,7 @@
   }
   .feature p{
     font-size:14px;
-    color:rgba(45,52,54,0.68);
+    color:rgba(38,38,38,0.68);
     margin:0;
   }
 
@@ -178,9 +169,7 @@
     gap:20px;
     padding:22px 0;
     border-bottom:1px solid var(--line);
-    transition:padding-left 0.2s ease;
   }
-  .belt-row:hover{padding-left:8px;}
   .belt-row:last-child{border-bottom:none;}
   .belt-tag{
     font-weight:700;
@@ -193,7 +182,7 @@
     white-space:nowrap;
   }
   .belt-row .class-name{font-weight:600;font-size:16px;}
-  .belt-row .time{color:rgba(255,255,255,0.55);font-size:14px;}
+  .belt-row .time{color:rgba(246,246,246,0.55);font-size:14px;}
 
   /* Contact */
   .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;}
@@ -207,7 +196,7 @@
   }
   .contact-list li:last-child{border-bottom:none;}
   .contact-list svg{width:20px;height:20px;flex:none;color:var(--red);margin-top:2px;}
-  .contact-list .label{display:block;font-size:12px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:rgba(45,52,54,0.5);margin-bottom:3px;}
+  .contact-list .label{display:block;font-size:12px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:rgba(38,38,38,0.5);margin-bottom:3px;}
   .contact-list .value{font-size:16px;font-weight:500;}
 
   footer{
@@ -229,7 +218,7 @@
   .footer-bottom{
     padding-top:20px;
     font-size:13px;
-    color:rgba(255,255,255,0.5);
+    color:rgba(246,246,246,0.5);
     display:flex;
     justify-content:space-between;
     flex-wrap:wrap;
@@ -250,8 +239,7 @@
     nav a{margin-left:0;}
     .hero{padding:60px 0 48px;}
     .hero p{font-size:16px;}
-    .hero-stripes{width:140px;right:-40px;}
-    section{padding:56px 0;}
+      section{padding:56px 0;}
     section h2{font-size:27px;}
     section .section-head{margin-bottom:28px;}
     .footer-top{flex-direction:column;}
@@ -270,6 +258,9 @@
     .hero h1{animation:rise 0.6s ease both;}
   }
   @keyframes rise{from{opacity:0;transform:translateY(12px);}to{opacity:1;transform:translateY(0);}}
+  #classes .eyebrow,.hero .kicker{color:var(--red-light);}
+  .btn{text-align:center;}
+  .contact-list .value{overflow-wrap:anywhere;}
 </style>
 </head>
 <body>
@@ -286,15 +277,12 @@
 </header>
 
 <section class="hero">
-  <div class="hero-stripes"><span></span><span></span><span></span></div>
+  
   <div class="wrap">
-    <span class="kicker">Est. 2011 · Prescot</span>
-    <h1>Discipline builds the <span style="color:var(--red);">kick.</span></h1>
-    <p>A traditional Taekwondo club for ages 6 and up. Structured belt progression, sparring, and patterns, taught in a small-class setting where every student gets corrected by name.</p>
-    <a class="btn" href="#contact">
-      Book a trial class
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-    </a>
+    <span class="kicker">Est. 2014 · Liverpool</span>
+    <h1>Respect. Confidence. <span style="color:var(--red);">Discipline.</span></h1>
+    <p>Step onto the mat and discover your full potential. Our traditional Taekwondo classes welcome ages 6 and up, with patterns and sparring in small groups where every student gets the attention they deserve.</p>
+    <a class="btn" href="#contact">Book a free trial class</a>
   </div>
 </section>
 
@@ -305,13 +293,13 @@
       <h2>How we train</h2>
     </div>
     <div class="about-top">
-      <p>Anfield trains students in Kukkiwon-style Taekwondo, covering poomsae (patterns), sparring, board breaking, and self-defence. Classes are split by age and ability, so beginners and advanced students each train at the right pace. We compete regionally twice a year and run an in-house grading every ten weeks.</p>
+      <p>Anfield Taekwondo trains students in Kukkiwon-style Taekwondo (the style seen in the Olympics), covering patterns, sparring, and self-defence. Classes are split by age and ability, so beginners and advanced students each train at the right pace. All our instructors are DBS checked and fully insured, so parents and students can feel confident from the very first class.</p>
     </div>
     <div class="feature-grid">
       <div class="feature">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7z"/></svg>
         <h3>Discipline &amp; focus</h3>
-        <p>Traditional etiquette and structured grading build focus that carries into school and work.</p>
+        <p>Traditional etiquette and structured training build focus that carries into school and work.</p>
       </div>
       <div class="feature">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg>
@@ -321,7 +309,7 @@
       <div class="feature">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
         <h3>Club community</h3>
-        <p>A close-knit club that competes together, grades together, and supports every student.</p>
+        <p>A close-knit club that trains together and supports every student.</p>
       </div>
     </div>
   </div>
@@ -335,19 +323,14 @@
     </div>
     <ul class="belt-list">
       <li class="belt-row">
-        <span class="belt-tag" style="background:transparent;color:#FFFFFF;border:2px solid #FFFFFF;">Kids</span>
+        <span class="belt-tag" style="background:transparent;color:#F6F6F6;border:2px solid #F6F6F6;">Kids</span>
         <span class="class-name">Kids class</span>
         <span class="time">Mon &amp; Fri, 5:00–6:30pm</span>
       </li>
       <li class="belt-row">
-        <span class="belt-tag" style="background:#2D3436;color:var(--red);border:2px solid var(--red);">Adults</span>
+        <span class="belt-tag" style="background:#262626;color:var(--red-light);border:2px solid var(--red);">Adults</span>
         <span class="class-name">Adults class</span>
         <span class="time">Mon &amp; Fri, 6:30–8:00pm</span>
-      </li>
-      <li class="belt-row">
-        <span class="belt-tag" style="background:var(--red);color:#fff;">Advanced</span>
-        <span class="class-name">Advanced class</span>
-        <span class="time">Wed, 6:30–8:00pm</span>
       </li>
     </ul>
   </div>
@@ -358,22 +341,22 @@
     <div>
       <div class="section-head">
         <span class="eyebrow">Get in touch</span>
-        <h2>Visit us</h2>
+        <h2>Book a free trial</h2>
       </div>
-      <p style="color:rgba(45,52,54,0.72);max-width:44ch;margin:0;">First class is free. Bring loose clothing and trainers &mdash; no kit needed until you join.</p>
+      <p style="color:rgba(38,38,38,0.72);max-width:44ch;margin:0;">To book your free first class, call 07854656736 or email us with the student&rsquo;s name and age, or simply show up on the day. Wear loose clothing &mdash; no kit needed until you join.</p>
     </div>
     <ul class="contact-list">
       <li>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        <div><span class="label">Address</span><span class="value">12 Sankey Street, Prescot, L34 1AB</span></div>
+        <div><span class="label">Address</span><span class="value">St Peter's Church, Langrove Street, Liverpool, L5 3PE</span></div>
       </li>
       <li>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        <div><span class="label">Phone</span><span class="value">0151 555 0192</span></div>
+        <div><span class="label">Phone</span><span class="value">07854656736</span></div>
       </li>
       <li>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
-        <div><span class="label">Email</span><span class="value">hello@anfieldtaekwondo.co.uk</span></div>
+        <div><span class="label">Email</span><span class="value">anfieldtaekwondo@gmail.com</span></div>
       </li>
     </ul>
   </div>
@@ -391,7 +374,7 @@
     </div>
     <div class="footer-bottom">
       <span>&copy; 2026 Anfield Taekwondo Club. All rights reserved.</span>
-      <span>12 Sankey Street, Prescot</span>
+      <span>St Peter's Church, Langrove Street, Liverpool</span>
     </div>
   </div>
 </footer>
