@@ -77,6 +77,16 @@
   /* Hero */
   .hero{padding:110px 0 90px;position:relative;overflow:hidden;background:linear-gradient(115deg, #262626 40%, #3d2728 65%, #6e2e31 100%);}
   .hero .wrap{position:relative;z-index:1;}
+  .hero-mark{
+    position:absolute;
+    right:-130px;
+    top:50%;
+    width:820px;
+    height:820px;
+    transform:translateY(-50%);
+    opacity:0.3;
+    pointer-events:none;
+  }
   .hero .kicker{
     color:var(--red);
     font-weight:700;
@@ -225,8 +235,13 @@
     gap:10px;
   }
 
+  @media (max-width:1000px){
+    .hero-mark{width:600px;height:600px;right:-220px;opacity:0.2;}
+  }
+
   @media (max-width:780px){
     .feature-grid{grid-template-columns:1fr;}
+    .hero-mark{width:480px;height:480px;right:-200px;opacity:0.2;}
   }
 
   @media (max-width:680px){
@@ -277,7 +292,7 @@
 </header>
 
 <section class="hero">
-  
+  <img class="hero-mark" src="logo.svg" alt="">
   <div class="wrap">
     <span class="kicker">Est. 2014 · Liverpool</span>
     <h1>Respect. Confidence. <span style="color:var(--red);">Discipline.</span></h1>
