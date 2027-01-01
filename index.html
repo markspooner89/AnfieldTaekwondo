@@ -20,7 +20,7 @@
   "email": "anfieldtaekwondo@gmail.com",
   "foundingDate": "2014",
   "address": {
-    "@type": "PostalAddress",
+    "@type": "PostalAddress",S
     "streetAddress": "St Peter's Church, Langrove Street",
     "addressLocality": "Liverpool",
     "postalCode": "L5 3PE",
@@ -259,24 +259,11 @@
   .contact-list .value{font-size:16px;font-weight:500;}
 
   footer{
-    padding:44px 0 32px;
+    padding:28px 0;
   }
-  .footer-top{
-    display:flex;
-    justify-content:space-between;
-    align-items:flex-start;
-    flex-wrap:wrap;
-    gap:24px;
-    padding-bottom:28px;
-    border-bottom:1px solid var(--line);
-  }
-  .footer-brand{font-family:'Anton',sans-serif;font-size:20px;text-transform:uppercase;}
-  .footer-nav{display:flex;align-items:center;gap:24px;flex-wrap:wrap;}
-  nav img,.footer-nav img{display:block;}
-  .footer-nav a{text-decoration:none;font-size:13px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;opacity:0.75;transition:opacity 0.2s ease;}
-  .footer-nav a:hover{opacity:1;}
+  nav img{display:block;}
   .footer-bottom{
-    padding-top:20px;
+    align-items:center;
     font-size:13px;
     color:rgba(246,246,246,0.5);
     display:flex;
@@ -308,12 +295,11 @@
       section{padding:56px 0;}
     section h2{font-size:27px;}
     section .section-head{margin-bottom:28px;}
-    .footer-top{flex-direction:column;}
   }
 
   @media (max-width:420px){
     .wrap{padding:0 14px;}
-    .brand,.footer-brand{font-size:18px;}
+    .brand{font-size:18px;}
     .btn{width:100%;justify-content:center;padding:15px 20px;}
     .belt-row{grid-template-columns:1fr;row-gap:8px;}
     .belt-tag{justify-self:start;}
@@ -433,17 +419,8 @@
 
 <footer>
   <div class="wrap">
-    <div class="footer-top">
-      <div class="footer-brand"><span style="color:var(--red);">Anfield</span> Taekwondo</div>
-      <div class="footer-nav">
-        <a href="#about">About</a>
-        <a href="#classes">Classes</a>
-        <a href="#contact">Contact</a>
-        <a href="https://www.instagram.com/anfieldtkd/"><img src="instagram.svg" alt="Anfield Taekwondo on Instagram" width="20" height="20"></a>
-      </div>
-    </div>
     <div class="footer-bottom">
-      <span>&copy; 2026 Anfield Taekwondo Club. All rights reserved.</span>
+      <span>&copy; Anfield Taekwondo Club. All rights reserved.</span>
       <span>St Peter's Church, Langrove Street, Liverpool</span>
     </div>
   </div>
