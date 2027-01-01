@@ -3,7 +3,43 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anfield Taekwondo Club</title>
+<title>Anfield Taekwondo | Kids &amp; Adult Taekwondo Classes in Liverpool</title>
+<meta name="description" content="Kids and adult taekwondo classes in Liverpool for ages 7 and up, every Monday and Friday. DBS-checked instructors, beginners welcome. Book a free trial class.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anfield Taekwondo">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Anfield Taekwondo | Kids &amp; Adult Taekwondo Classes in Liverpool">
+<meta property="og:description" content="Kids and adult taekwondo classes in Liverpool for ages 7 and up, every Monday and Friday. DBS-checked instructors, beginners welcome. Book a free trial class.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsActivityLocation",
+  "name": "Anfield Taekwondo",
+  "description": "Kids and adult taekwondo classes in Liverpool for ages 7 and up, every Monday and Friday. DBS-checked instructors, beginners welcome. Book a free trial class.",
+  "telephone": "+447854656736",
+  "email": "anfieldtaekwondo@gmail.com",
+  "foundingDate": "2014",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "St Peter's Church, Langrove Street",
+    "addressLocality": "Liverpool",
+    "postalCode": "L5 3PE",
+    "addressCountry": "GB"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Friday"
+    ],
+    "opens": "17:00",
+    "closes": "20:00"
+  },
+  "sameAs": [
+    "https://www.instagram.com/anfieldtkd/"
+  ]
+}
+</script>
 <link rel="icon" href="favicon.ico" sizes="any">
 <meta name="format-detection" content="telephone=no, email=no">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -108,6 +144,15 @@
     margin-top:26px;
     color:rgba(246,246,246,0.72);
   }
+  .hero .tagline{
+    font-family:'Anton', 'Arial Black', sans-serif;
+    font-size:clamp(20px,2.6vw,30px);
+    line-height:1.2;
+    text-transform:uppercase;
+    color:var(--ink);
+    margin:20px 0 0;
+  }
+  .hero .tagline + p{margin-top:18px;}
   .btn{
     display:inline-flex;
     align-items:center;
@@ -193,6 +238,9 @@
     white-space:nowrap;
   }
   .belt-row .class-name{font-weight:600;font-size:16px;}
+  .belt-row h3{font-family:inherit;font-weight:600;font-size:16px;text-transform:none;letter-spacing:0;}
+  .belt-row p{margin:4px 0 0;max-width:56ch;font-size:14px;color:rgba(246,246,246,0.72);}
+  .contact-list a{text-underline-offset:3px;}
   .belt-row .time{color:rgba(246,246,246,0.55);font-size:14px;}
 
   /* Contact */
@@ -223,7 +271,8 @@
     border-bottom:1px solid var(--line);
   }
   .footer-brand{font-family:'Anton',sans-serif;font-size:20px;text-transform:uppercase;}
-  .footer-nav{display:flex;gap:24px;flex-wrap:wrap;}
+  .footer-nav{display:flex;align-items:center;gap:24px;flex-wrap:wrap;}
+  nav img,.footer-nav img{display:block;}
   .footer-nav a{text-decoration:none;font-size:13px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;opacity:0.75;transition:opacity 0.2s ease;}
   .footer-nav a:hover{opacity:1;}
   .footer-bottom{
@@ -249,7 +298,7 @@
     .wrap{padding:0 18px;}
     .contact-grid{grid-template-columns:1fr;gap:36px;}
     .belt-row{grid-template-columns:88px 1fr;gap:14px;}
-    .belt-row .time{grid-column:1 / -1;}
+    .belt-row .time{grid-column:2;}
     header .wrap{flex-wrap:wrap;row-gap:10px;}
     nav{width:100%;flex-wrap:wrap;column-gap:20px;row-gap:8px;}
     nav a{margin-left:0;}
@@ -267,6 +316,7 @@
     .btn{width:100%;justify-content:center;padding:15px 20px;}
     .belt-row{grid-template-columns:1fr;row-gap:8px;}
     .belt-tag{justify-self:start;}
+    .belt-row .time{grid-column:1;}
   }
 
   :focus-visible{outline:2px solid var(--red);outline-offset:3px;}
@@ -288,6 +338,7 @@
       <a href="#about">About</a>
       <a href="#classes">Classes</a>
       <a href="#contact">Contact</a>
+      <a href="https://www.instagram.com/anfieldtkd/"><img src="instagram.svg" alt="Anfield Taekwondo on Instagram" width="20" height="20"></a>
     </nav>
   </div>
 </header>
@@ -296,8 +347,9 @@
   <img class="hero-mark" src="logo.svg" alt="">
   <div class="wrap">
     <span class="kicker">Est. 2014 · Liverpool</span>
-    <h1>Respect. Confidence. <span style="color:var(--red);">Discipline.</span></h1>
-    <p>Step onto the mat and discover your full potential. Our traditional Taekwondo classes welcome ages 6 and up, with patterns and sparring in small groups where every student gets the attention they deserve.</p>
+    <h1>Taekwondo classes in <span style="color:var(--red);">Liverpool</span></h1>
+    <p class="tagline">Respect. Confidence. Discipline.</p>
+    <p>Step onto the mat and discover your full potential. Our traditional Taekwondo classes welcome ages 7 and up, with patterns and sparring in small groups where every student gets the attention they deserve.</p>
     <a class="btn" href="#contact">Book a free trial class</a>
   </div>
 </section>
@@ -335,17 +387,17 @@
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">Timetable</span>
-      <h2>Weekly classes</h2>
+      <h2>Weekly taekwondo classes</h2>
     </div>
     <ul class="belt-list">
       <li class="belt-row">
         <span class="belt-tag" style="background:transparent;color:#F6F6F6;border:2px solid #F6F6F6;">Kids</span>
-        <span class="class-name">Kids class</span>
+        <div><h3>Kids&rsquo; taekwondo classes</h3><p>For children aged 7 and up. Patterns, sparring and self-defence in small groups, with beginners welcome.</p></div>
         <span class="time">Mon &amp; Fri, 5:00–6:30pm</span>
       </li>
       <li class="belt-row">
         <span class="belt-tag" style="background:#262626;color:var(--red-light);border:2px solid var(--red);">Adults</span>
-        <span class="class-name">Adults class</span>
+        <div><h3>Adult taekwondo classes</h3><p>Build fitness, flexibility and technique at your own pace, whether you&rsquo;re a beginner or more advanced.</p></div>
         <span class="time">Mon &amp; Fri, 6:30–8:00pm</span>
       </li>
     </ul>
@@ -359,20 +411,20 @@
         <span class="eyebrow">Get in touch</span>
         <h2>Book a free trial</h2>
       </div>
-      <p style="color:rgba(38,38,38,0.72);max-width:44ch;margin:0;">To book your free first class, call 07854656736 or email us with the student&rsquo;s name and age, or simply show up on the day. Wear loose clothing &mdash; no kit needed until you join.</p>
+      <p style="color:rgba(38,38,38,0.72);max-width:44ch;margin:0;">Free trial classes are open to ages 7 and up. To book yours, call <a href="tel:+447854656736">07854656736</a> or <a href="mailto:anfieldtaekwondo@gmail.com">email us</a> with the student&rsquo;s name and age, or simply show up on the day. Wear loose clothing &mdash; no kit needed until you join.</p>
     </div>
     <ul class="contact-list">
       <li>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        <div><span class="label">Address</span><span class="value">St Peter's Church, Langrove Street, Liverpool, L5 3PE</span></div>
+        <div><span class="label">Address</span><a class="value" href="https://www.google.com/maps/search/?api=1&amp;query=St+Peter%27s+Church%2C+Langrove+Street%2C+Liverpool+L5+3PE">St Peter's Church, Langrove Street, Liverpool, L5 3PE</a></div>
       </li>
       <li>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        <div><span class="label">Phone</span><span class="value">07854656736</span></div>
+        <div><span class="label">Phone</span><a class="value" href="tel:+447854656736">07854656736</a></div>
       </li>
       <li>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
-        <div><span class="label">Email</span><span class="value">anfieldtaekwondo@gmail.com</span></div>
+        <div><span class="label">Email</span><a class="value" href="mailto:anfieldtaekwondo@gmail.com">anfieldtaekwondo@gmail.com</a></div>
       </li>
     </ul>
   </div>
@@ -386,6 +438,7 @@
         <a href="#about">About</a>
         <a href="#classes">Classes</a>
         <a href="#contact">Contact</a>
+        <a href="https://www.instagram.com/anfieldtkd/"><img src="instagram.svg" alt="Anfield Taekwondo on Instagram" width="20" height="20"></a>
       </div>
     </div>
     <div class="footer-bottom">
