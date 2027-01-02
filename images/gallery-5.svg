@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#5a3436"/>
+  <g fill="none" stroke="#F6F6F6" stroke-opacity=".55" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="325" y="200" width="150" height="120" rx="8"/><circle cx="365" cy="240" r="13"/><path d="M328 308l46-38 28 22 32-32 38 36"/>
+  </g>
+  <text x="400" y="385" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#F6F6F6" fill-opacity=".75">Photo 5</text>
+</svg>
